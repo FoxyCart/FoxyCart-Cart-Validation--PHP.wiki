@@ -1,1 +1,22 @@
-Welcome to the FoxyCart-Cart-Validation--PHP wiki!
+More coming soon, but here's a quick intro. First, edit the config settings at the top of the file. Most importantly, your $secret and $cart_url.
+
+Then, start the output buffer right at the top of your @<body>@, like this:
+
+<pre>
+<?php
+require_once('path/to/foxycart.verification.php');
+ob_start();
+?>
+</pre>
+
+Then at the very bottom, above your closing @</body>@ tag, add this:
+
+<pre>
+<?php
+$output = ob_get_contents();
+ob_end_clean();
+echo FoxyCart_Helper::fc_hash_html($output);
+?>
+</pre>
+
+That _should_ generate your HTML fully 
