@@ -1,3 +1,5 @@
+Complete documentation on the FoxyCart functionality (but not this specific piece of code) is here: http://wiki.foxycart.com/v/0.7.0/advanced/hmac_validation
+
 More coming soon, but here's a quick intro. First, edit the config settings at the top of the file. Most importantly, your $secret and $cart_url.
 
 Then, start the output buffer right at the top of your @<body>@, like this:
