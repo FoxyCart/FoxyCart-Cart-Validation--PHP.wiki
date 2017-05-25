@@ -2,6 +2,8 @@ Complete documentation on the FoxyCart functionality (but not this specific piec
 
 More coming soon, but here's a quick intro. First, edit the config settings at the top of the file. Most importantly, your $secret and $cart_url.
 
+On your website, ensure each of your add to carts have a `name`, `price` and `code` attribute set.
+
 Make sure each of your Add To Carts have:
 * the product code
 * the product name
