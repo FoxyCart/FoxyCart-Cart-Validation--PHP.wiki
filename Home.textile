@@ -6,7 +6,7 @@ Then, start the output buffer right at the top of your @<body>@, like this:
 
 <pre>
 <?php
-require_once('path/to/foxycart.verification.php');
+require_once('path/to/foxycart.cart_validation.php');
 ob_start();
 ?>
 </pre>
