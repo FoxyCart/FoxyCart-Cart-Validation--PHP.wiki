@@ -4,11 +4,6 @@ More coming soon, but here's a quick intro. First, edit the config settings at t
 
 On your website, ensure each of your add to carts have a `name`, `price` and `code` attribute set.
 
-Make sure each of your Add To Carts have:
-* the product code
-* the product name
-* and a product value
-
 Then, start the output buffer right at the top of your @<body>@, like this:
 
 <pre>
